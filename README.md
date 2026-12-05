@@ -4,3 +4,4 @@ This is my first Git Repository.
 Author - Mohammad Faishal Rain
 <br>
 BEIT engineering student at NCIT college.
+Do Difficult Things Early.
