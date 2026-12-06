@@ -7,4 +7,4 @@ BEIT engineering student at NCIT college.
 <br>
 Do Difficult Things Early.
 <br>
-Surround Yourself Ith Achievers.
+Surround Yourself With Achievers.
