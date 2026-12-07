@@ -1,10 +1,12 @@
 # Dev
-<br>
 This is my first Git Repository.
 <br>
 Author - Mohammad Faishal Rain
 <br>
-BEIT engineering student at NCIT college.
+ 🎓 BEIT Engineering Student at NCIT College.
+ 
+🏛️ Pokhara University
+📍 Kathmandu, Nepal
 <br>
 Do Difficult Things Early.
 <br>
